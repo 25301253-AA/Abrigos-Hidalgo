@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ],
         /*ROPA*/
         ropa: [
-            { nombre: "Prenda 1", imagen: "Ropa1.jpeg" },
+            { nombre: "Prenda 1", imagen: "Ropa.jpeg" },
             { nombre: "Prenda 2", imagen: "Ropa2.jpeg" },
             { nombre: "Prenda 3", imagen: "Ropa3.jpeg" },
             { nombre: "Prenda 4", imagen: "Ropa4.jpeg" },
@@ -121,7 +121,29 @@ document.addEventListener("DOMContentLoaded", () => {
             { nombre: "Maquillaje 17", imagen: "Maquillaje17.jpeg" },
             { nombre: "Maquillaje 18", imagen: "Maquillaje18.jpeg" },
             { nombre: "Maquillaje 19", imagen: "Maquillaje19.jpeg" },
-            { nombre: "Maquillaje 20", imagen: "Maquillaje20.jpeg" }
+            { nombre: "Maquillaje 20", imagen: "Maquillaje20.jpeg" },
+            { nombre: "Maquillaje 21", imagen: "Maquillaje21.jpeg" },
+            { nombre: "Maquillaje 22", imagen: "Maquillaje22.jpeg" },
+            { nombre: "Maquillaje 23", imagen: "Maquillaje23.jpeg" },
+            { nombre: "Maquillaje 24", imagen: "Maquillaje24.jpeg" },
+            { nombre: "Maquillaje 25", imagen: "Maquillaje25.jpeg" },
+            { nombre: "Maquillaje 26", imagen: "Maquillaje26.jpeg" },
+            { nombre: "Maquillaje 27", imagen: "Maquillaje27.jpeg" },
+            { nombre: "Maquillaje 28", imagen: "Maquillaje28.jpeg" },
+            { nombre: "Maquillaje 29", imagen: "Maquillaje29.jpeg" },
+            { nombre: "Maquillaje 30", imagen: "Maquillaje30.jpeg" },
+            { nombre: "Maquillaje 31", imagen: "Maquillaje31.jpeg" },
+            { nombre: "Maquillaje 32", imagen: "Maquillaje32.jpeg" },
+            { nombre: "Maquillaje 33", imagen: "Maquillaje33.jpeg" },
+            { nombre: "Maquillaje 34", imagen: "Maquillaje34.jpeg" },
+            { nombre: "Maquillaje 35", imagen: "Maquillaje35.jpeg" },
+            { nombre: "Maquillaje 36", imagen: "Maquillaje36.jpeg" },
+            { nombre: "Maquillaje 37", imagen: "Maquillaje37.jpeg" },
+            { nombre: "Maquillaje 38", imagen: "Maquillaje38.jpeg" },
+            { nombre: "Maquillaje 39", imagen: "Maquillaje39.jpeg" },
+            { nombre: "Maquillaje 40", imagen: "Maquillaje40.jpeg" }
+            
+            
         ]
 
     };
