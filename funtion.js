@@ -35,8 +35,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const productosCatalogo = {
 
         abrigos: [
-            { nombre: "Abrigo 1", imagen: "Abrigo.jpeg" },
-            { nombre: "Abrigo 2", imagen: "Abriguito.jpeg" },
+            { nombre: "Abrigo Vino", imagen: "Abrigo.jpeg" },
+            { nombre: "Abrigo Lila", imagen: "Abriguito.jpeg" },
             { nombre: "Abrigo 3", imagen: "Abrigo3.jpeg" },
             { nombre: "Abrigo 4", imagen: "Abrigo4.jpeg" },
             { nombre: "Abrigo 5", imagen: "Abrigo5.jpeg" },
@@ -54,7 +54,18 @@ document.addEventListener("DOMContentLoaded", () => {
             { nombre: "Abrigo 17", imagen: "Abrigo17.jpeg" },
             { nombre: "Abrigo 18", imagen: "Abrigo18.jpeg" },
             { nombre: "Abrigo 19", imagen: "Abrigo19.jpeg" },
-            { nombre: "Abrigo 20", imagen: "Abrigo20.jpeg" }
+            { nombre: "Abrigo 20", imagen: "Abrigo20.jpeg" },
+            { nombre: "Abrigo 21", imagen: "Abrigo21.jpeg" },
+            { nombre: "Abrigo 22", imagen: "Abrigo22.jpeg" },
+            { nombre: "Abrigo 23", imagen: "Abrigo23.jpeg" },
+            { nombre: "Abrigo 24", imagen: "Abrigo24.jpeg" },
+            { nombre: "Abrigo 25", imagen: "Abrigo25.jpeg" },
+            { nombre: "Abrigo 26", imagen: "Abrigo26.jpeg" },
+            { nombre: "Abrigo 27", imagen: "Abrigo27.jpeg" },
+            { nombre: "Abrigo 28", imagen: "Abrigo28.jpeg" },
+            { nombre: "Abrigo 29", imagen: "Abrigo29.jpeg" },
+            { nombre: "Abrigo 30", imagen: "Abrigo30.jpeg" }
+            
         ],
         /*ROPA*/
         ropa: [
@@ -77,7 +88,17 @@ document.addEventListener("DOMContentLoaded", () => {
             { nombre: "Prenda 17", imagen: "Ropa17.jpeg" },
             { nombre: "Prenda 18", imagen: "Ropa18.jpeg" },
             { nombre: "Prenda 19", imagen: "Ropa19.jpeg" },
-            { nombre: "Prenda 20", imagen: "Ropa20.jpeg" }
+            { nombre: "Prenda 20", imagen: "Ropa20.jpeg" },
+            { nombre: "Prenda 21", imagen: "Ropa21.jpeg" },
+            { nombre: "Prenda 22", imagen: "Ropa22.jpeg" },
+            { nombre: "Prenda 23", imagen: "Ropa23.jpeg" },
+            { nombre: "Prenda 24", imagen: "Ropa24.jpeg" },
+            { nombre: "Prenda 25", imagen: "Ropa25.jpeg" },
+            { nombre: "Prenda 26", imagen: "Ropa26.jpeg" },
+            { nombre: "Prenda 27", imagen: "Ropa27.jpeg" },
+            { nombre: "Prenda 28", imagen: "Ropa28.jpeg" },
+            { nombre: "Prenda 29", imagen: "Ropa29.jpeg" },
+            { nombre: "Prenda 30", imagen: "Ropa30.jpeg" }
         ],
         /*Maquillaje*/
         maquillaje: [
